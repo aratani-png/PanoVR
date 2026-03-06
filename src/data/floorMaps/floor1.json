@@ -1,0 +1,21 @@
+{
+  "floorId": "floor-1",
+  "floorName": "1F",
+  "width": 10,
+  "height": 10,
+  "startPosition": { "x": 5, "y": 5 },
+  "cells": [
+    { "x": 4, "y": 4, "isAccessible": true, "panoramaId": "pano_4_4", "metadata": { "roomName": "Living Room" } },
+    { "x": 5, "y": 4, "isAccessible": true, "panoramaId": "pano_5_4", "metadata": { "roomName": "Living Room" } },
+    { "x": 6, "y": 4, "isAccessible": true, "panoramaId": "pano_6_4", "metadata": { "roomName": "Living Room" } },
+    { "x": 4, "y": 5, "isAccessible": true, "panoramaId": "pano_4_5", "metadata": { "roomName": "Living Room" } },
+    { "x": 5, "y": 5, "isAccessible": true, "panoramaId": "pano_5_5", "metadata": { "roomName": "Living Room" } },
+    { "x": 6, "y": 5, "isAccessible": true, "panoramaId": "pano_6_5", "metadata": { "roomName": "Kitchen" } },
+    { "x": 4, "y": 6, "isAccessible": true, "panoramaId": "pano_4_6", "metadata": { "roomName": "Hallway" } },
+    { "x": 5, "y": 6, "isAccessible": true, "panoramaId": "pano_5_6", "metadata": { "roomName": "Hallway" } },
+    { "x": 6, "y": 6, "isAccessible": true, "panoramaId": "pano_6_6", "metadata": { "roomName": "Kitchen" } },
+    { "x": 5, "y": 7, "isAccessible": true, "panoramaId": "pano_5_7", "metadata": { "roomName": "Entrance" } },
+    { "x": 3, "y": 5, "isAccessible": false, "panoramaId": null, "metadata": { "roomName": "Wall" } },
+    { "x": 7, "y": 5, "isAccessible": false, "panoramaId": null, "metadata": { "roomName": "Wall" } }
+  ]
+}
